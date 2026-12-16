@@ -26,16 +26,16 @@ Lightning Address platform + Nostr CRM, connected via Nostr Wallet Connect. &nbs
 | **Listener**   | Nostr / Lightning background event listener         | [`apps/listener`](https://github.com/lawalletio/lawallet-nwc/tree/main/apps/listener) | —                                            |
 | **Umbrel app** | One-click self-host on [Umbrel](https://umbrel.com) | [`umbrel-app-store`](https://github.com/lawalletio/umbrel-app-store)                  | —                                            |
 | **Start9 app** | Service package for [StartOS](https://start9.com)   | [`lawallet-startos`](https://github.com/lawalletio/lawallet-startos)                  | —                                            |
-| **Android Wallet** | Kotlin android wallet [Android Wallet](https://lawallet.io/android)   | [`android-wallet`](https://github.com/lawalletio/android-wallet)                  | —                                            |
 
 ### 🔌 Integrations & apps
 
 | Project            | Description                                    | Repo                                                                     | Live                                                                    |
 | :----------------- | :--------------------------------------------- | :----------------------------------------------------------------------- | :---------------------------------------------------------------------- |
-| **WordPress**      | LNURL + NIP-05 discovery plugin                | [`lawallet-wordpress`](https://github.com/lawalletio/lawallet-wordpress) | [wordpress.lawallet.io](https://wordpress.lawallet.io)                  |
+| **Android Wallet** | Onchain + Lightining + USDT  [Android Wallet](https://lawallet.io/android)   | [`android-wallet`](https://github.com/lawalletio/android-wallet)                  | [`ZapStore link`](https://zapstore.dev/apps/io.lawallet.wallet) |
 | **Flutter POS**    | Native Android point of sale (Ciontek CS30Pro) | [`flutter-pos`](https://github.com/lawalletio/flutter-pos)               | [`Zapstore link`](https://zapstore.dev/apps/ar.lawallet.lawallet_pos)   |
 | **Card installer** | Program BoltCards from Android                 | [`card-installer`](https://github.com/lawalletio/card-installer)         | [`Zapstore link`](https://zapstore.dev/apps/com.lacrypta.cardinstaller) |
 | **Card manager**   | Activate & reset NFC cards                     | [`card-manager`](https://github.com/lawalletio/card-manager)             | [`Zapstore link`](https://zapstore.dev/apps/io.lawallet.cardactivation) |
+| **WordPress**      | LNURL + NIP-05 discovery plugin                | [`lawallet-wordpress`](https://github.com/lawalletio/lawallet-wordpress) | [wordpress.lawallet.io](https://wordpress.lawallet.io)                  |
 
 ### 📚 Documentation
 
