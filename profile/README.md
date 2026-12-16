@@ -26,6 +26,7 @@ Lightning Address platform + Nostr CRM, connected via Nostr Wallet Connect. &nbs
 | **Listener**   | Nostr / Lightning background event listener         | [`apps/listener`](https://github.com/lawalletio/lawallet-nwc/tree/main/apps/listener) | —                                            |
 | **Umbrel app** | One-click self-host on [Umbrel](https://umbrel.com) | [`umbrel-app-store`](https://github.com/lawalletio/umbrel-app-store)                  | —                                            |
 | **Start9 app** | Service package for [StartOS](https://start9.com)   | [`lawallet-startos`](https://github.com/lawalletio/lawallet-startos)                  | —                                            |
+| **Android Wallet** | Kotlin android wallet [Android Wallet](https://lawallet.io/android)   | [`android-wallet`](https://github.com/lawalletio/android-wallet)                  | —                                            |
 
 ### 🔌 Integrations & apps
 
