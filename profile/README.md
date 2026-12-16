@@ -41,6 +41,7 @@ Lightning Address platform + Nostr CRM, connected via Nostr Wallet Connect. &nbs
 | Project  | Description                            | Repo                                         | Live                                         |
 | :------- | :------------------------------------- | :------------------------------------------- | :------------------------------------------- |
 | **Docs** | Interactive docs (Fumadocs + Sandpack) | [`docs`](https://github.com/lawalletio/docs) | [docs.lawallet.io](https://docs.lawallet.io) |
+| **Branding** | Branding kit | [`docs`](https://github.com/lawalletio/branding) | [Branding page](https://lawalletio.github.io/branding/) |
 
 ---
 
